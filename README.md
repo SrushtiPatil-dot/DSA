@@ -39,6 +39,7 @@
 | [0169-majority-element](https://github.com/SrushtiPatil-dot/DSA/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/SrushtiPatil-dot/DSA/tree/master/0229-majority-element-ii) |
 | [1480-running-sum-of-1d-array](https://github.com/SrushtiPatil-dot/DSA/tree/master/1480-running-sum-of-1d-array) |
+| [1672-richest-customer-wealth](https://github.com/SrushtiPatil-dot/DSA/tree/master/1672-richest-customer-wealth) |
 | [2404-most-frequent-even-element](https://github.com/SrushtiPatil-dot/DSA/tree/master/2404-most-frequent-even-element) |
 ## Hash Table
 |  |
@@ -76,4 +77,8 @@
 |  |
 | ------- |
 | [1480-running-sum-of-1d-array](https://github.com/SrushtiPatil-dot/DSA/tree/master/1480-running-sum-of-1d-array) |
+## Matrix
+|  |
+| ------- |
+| [1672-richest-customer-wealth](https://github.com/SrushtiPatil-dot/DSA/tree/master/1672-richest-customer-wealth) |
 <!---LeetCode Topics End-->
