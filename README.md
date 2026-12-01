@@ -38,6 +38,7 @@
 | ------- |
 | [0169-majority-element](https://github.com/SrushtiPatil-dot/DSA/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/SrushtiPatil-dot/DSA/tree/master/0229-majority-element-ii) |
+| [1480-running-sum-of-1d-array](https://github.com/SrushtiPatil-dot/DSA/tree/master/1480-running-sum-of-1d-array) |
 | [2404-most-frequent-even-element](https://github.com/SrushtiPatil-dot/DSA/tree/master/2404-most-frequent-even-element) |
 ## Hash Table
 |  |
@@ -71,4 +72,8 @@
 |  |
 | ------- |
 | [3438-find-valid-pair-of-adjacent-digits-in-string](https://github.com/SrushtiPatil-dot/DSA/tree/master/3438-find-valid-pair-of-adjacent-digits-in-string) |
+## Prefix Sum
+|  |
+| ------- |
+| [1480-running-sum-of-1d-array](https://github.com/SrushtiPatil-dot/DSA/tree/master/1480-running-sum-of-1d-array) |
 <!---LeetCode Topics End-->
