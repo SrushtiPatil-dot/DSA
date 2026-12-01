@@ -37,11 +37,13 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/SrushtiPatil-dot/DSA/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/SrushtiPatil-dot/DSA/tree/master/0229-majority-element-ii) |
 | [2404-most-frequent-even-element](https://github.com/SrushtiPatil-dot/DSA/tree/master/2404-most-frequent-even-element) |
 ## Hash Table
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/SrushtiPatil-dot/DSA/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/SrushtiPatil-dot/DSA/tree/master/0229-majority-element-ii) |
 | [2404-most-frequent-even-element](https://github.com/SrushtiPatil-dot/DSA/tree/master/2404-most-frequent-even-element) |
 ## Divide and Conquer
 |  |
@@ -51,13 +53,16 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/SrushtiPatil-dot/DSA/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/SrushtiPatil-dot/DSA/tree/master/0229-majority-element-ii) |
 ## Counting
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/SrushtiPatil-dot/DSA/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/SrushtiPatil-dot/DSA/tree/master/0229-majority-element-ii) |
 | [2404-most-frequent-even-element](https://github.com/SrushtiPatil-dot/DSA/tree/master/2404-most-frequent-even-element) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/SrushtiPatil-dot/DSA/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/SrushtiPatil-dot/DSA/tree/master/0229-majority-element-ii) |
 <!---LeetCode Topics End-->
