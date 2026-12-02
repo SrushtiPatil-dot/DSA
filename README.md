@@ -41,6 +41,7 @@
 | [0027-remove-element](https://github.com/SrushtiPatil-dot/DSA/tree/master/0027-remove-element) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/SrushtiPatil-dot/DSA/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0169-majority-element](https://github.com/SrushtiPatil-dot/DSA/tree/master/0169-majority-element) |
+| [0217-contains-duplicate](https://github.com/SrushtiPatil-dot/DSA/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/SrushtiPatil-dot/DSA/tree/master/0229-majority-element-ii) |
 | [0283-move-zeroes](https://github.com/SrushtiPatil-dot/DSA/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/SrushtiPatil-dot/DSA/tree/master/0485-max-consecutive-ones) |
@@ -54,6 +55,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/SrushtiPatil-dot/DSA/tree/master/0001-two-sum) |
 | [0169-majority-element](https://github.com/SrushtiPatil-dot/DSA/tree/master/0169-majority-element) |
+| [0217-contains-duplicate](https://github.com/SrushtiPatil-dot/DSA/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/SrushtiPatil-dot/DSA/tree/master/0229-majority-element-ii) |
 | [2404-most-frequent-even-element](https://github.com/SrushtiPatil-dot/DSA/tree/master/2404-most-frequent-even-element) |
 | [3438-find-valid-pair-of-adjacent-digits-in-string](https://github.com/SrushtiPatil-dot/DSA/tree/master/3438-find-valid-pair-of-adjacent-digits-in-string) |
@@ -65,6 +67,7 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/SrushtiPatil-dot/DSA/tree/master/0169-majority-element) |
+| [0217-contains-duplicate](https://github.com/SrushtiPatil-dot/DSA/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/SrushtiPatil-dot/DSA/tree/master/0229-majority-element-ii) |
 | [0905-sort-array-by-parity](https://github.com/SrushtiPatil-dot/DSA/tree/master/0905-sort-array-by-parity) |
 ## Counting
