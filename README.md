@@ -57,6 +57,7 @@
 | [0169-majority-element](https://github.com/SrushtiPatil-dot/DSA/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/SrushtiPatil-dot/DSA/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/SrushtiPatil-dot/DSA/tree/master/0229-majority-element-ii) |
+| [0242-valid-anagram](https://github.com/SrushtiPatil-dot/DSA/tree/master/0242-valid-anagram) |
 | [2404-most-frequent-even-element](https://github.com/SrushtiPatil-dot/DSA/tree/master/2404-most-frequent-even-element) |
 | [3438-find-valid-pair-of-adjacent-digits-in-string](https://github.com/SrushtiPatil-dot/DSA/tree/master/3438-find-valid-pair-of-adjacent-digits-in-string) |
 ## Divide and Conquer
@@ -69,6 +70,7 @@
 | [0169-majority-element](https://github.com/SrushtiPatil-dot/DSA/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/SrushtiPatil-dot/DSA/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/SrushtiPatil-dot/DSA/tree/master/0229-majority-element-ii) |
+| [0242-valid-anagram](https://github.com/SrushtiPatil-dot/DSA/tree/master/0242-valid-anagram) |
 | [0905-sort-array-by-parity](https://github.com/SrushtiPatil-dot/DSA/tree/master/0905-sort-array-by-parity) |
 ## Counting
 |  |
@@ -85,6 +87,7 @@
 ## String
 |  |
 | ------- |
+| [0242-valid-anagram](https://github.com/SrushtiPatil-dot/DSA/tree/master/0242-valid-anagram) |
 | [3438-find-valid-pair-of-adjacent-digits-in-string](https://github.com/SrushtiPatil-dot/DSA/tree/master/3438-find-valid-pair-of-adjacent-digits-in-string) |
 ## Prefix Sum
 |  |
