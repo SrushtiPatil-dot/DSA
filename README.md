@@ -84,6 +84,7 @@
 | [0242-valid-anagram](https://github.com/SrushtiPatil-dot/DSA/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/SrushtiPatil-dot/DSA/tree/master/0347-top-k-frequent-elements) |
 | [0905-sort-array-by-parity](https://github.com/SrushtiPatil-dot/DSA/tree/master/0905-sort-array-by-parity) |
+| [1859-sorting-the-sentence](https://github.com/SrushtiPatil-dot/DSA/tree/master/1859-sorting-the-sentence) |
 ## Counting
 |  |
 | ------- |
@@ -103,6 +104,7 @@
 | ------- |
 | [0049-group-anagrams](https://github.com/SrushtiPatil-dot/DSA/tree/master/0049-group-anagrams) |
 | [0242-valid-anagram](https://github.com/SrushtiPatil-dot/DSA/tree/master/0242-valid-anagram) |
+| [1859-sorting-the-sentence](https://github.com/SrushtiPatil-dot/DSA/tree/master/1859-sorting-the-sentence) |
 | [2042-check-if-numbers-are-ascending-in-a-sentence](https://github.com/SrushtiPatil-dot/DSA/tree/master/2042-check-if-numbers-are-ascending-in-a-sentence) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/SrushtiPatil-dot/DSA/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [3438-find-valid-pair-of-adjacent-digits-in-string](https://github.com/SrushtiPatil-dot/DSA/tree/master/3438-find-valid-pair-of-adjacent-digits-in-string) |
@@ -143,4 +145,8 @@
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/SrushtiPatil-dot/DSA/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/SrushtiPatil-dot/DSA/tree/master/0347-top-k-frequent-elements) |
+## Bubble Sort
+|  |
+| ------- |
+| [1859-sorting-the-sentence](https://github.com/SrushtiPatil-dot/DSA/tree/master/1859-sorting-the-sentence) |
 <!---LeetCode Topics End-->
