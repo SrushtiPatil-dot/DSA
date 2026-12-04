@@ -102,6 +102,7 @@
 | ------- |
 | [0049-group-anagrams](https://github.com/SrushtiPatil-dot/DSA/tree/master/0049-group-anagrams) |
 | [0242-valid-anagram](https://github.com/SrushtiPatil-dot/DSA/tree/master/0242-valid-anagram) |
+| [2042-check-if-numbers-are-ascending-in-a-sentence](https://github.com/SrushtiPatil-dot/DSA/tree/master/2042-check-if-numbers-are-ascending-in-a-sentence) |
 | [3438-find-valid-pair-of-adjacent-digits-in-string](https://github.com/SrushtiPatil-dot/DSA/tree/master/3438-find-valid-pair-of-adjacent-digits-in-string) |
 | [3442-maximum-difference-between-even-and-odd-frequency-i](https://github.com/SrushtiPatil-dot/DSA/tree/master/3442-maximum-difference-between-even-and-odd-frequency-i) |
 | [3884-first-matching-character-from-both-ends](https://github.com/SrushtiPatil-dot/DSA/tree/master/3884-first-matching-character-from-both-ends) |
