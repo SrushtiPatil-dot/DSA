@@ -48,6 +48,7 @@
 | [0283-move-zeroes](https://github.com/SrushtiPatil-dot/DSA/tree/master/0283-move-zeroes) |
 | [0347-top-k-frequent-elements](https://github.com/SrushtiPatil-dot/DSA/tree/master/0347-top-k-frequent-elements) |
 | [0485-max-consecutive-ones](https://github.com/SrushtiPatil-dot/DSA/tree/master/0485-max-consecutive-ones) |
+| [0560-subarray-sum-equals-k](https://github.com/SrushtiPatil-dot/DSA/tree/master/0560-subarray-sum-equals-k) |
 | [0724-find-pivot-index](https://github.com/SrushtiPatil-dot/DSA/tree/master/0724-find-pivot-index) |
 | [0905-sort-array-by-parity](https://github.com/SrushtiPatil-dot/DSA/tree/master/0905-sort-array-by-parity) |
 | [1480-running-sum-of-1d-array](https://github.com/SrushtiPatil-dot/DSA/tree/master/1480-running-sum-of-1d-array) |
@@ -67,6 +68,7 @@
 | [0229-majority-element-ii](https://github.com/SrushtiPatil-dot/DSA/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/SrushtiPatil-dot/DSA/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/SrushtiPatil-dot/DSA/tree/master/0347-top-k-frequent-elements) |
+| [0560-subarray-sum-equals-k](https://github.com/SrushtiPatil-dot/DSA/tree/master/0560-subarray-sum-equals-k) |
 | [2404-most-frequent-even-element](https://github.com/SrushtiPatil-dot/DSA/tree/master/2404-most-frequent-even-element) |
 | [3438-find-valid-pair-of-adjacent-digits-in-string](https://github.com/SrushtiPatil-dot/DSA/tree/master/3438-find-valid-pair-of-adjacent-digits-in-string) |
 | [3442-maximum-difference-between-even-and-odd-frequency-i](https://github.com/SrushtiPatil-dot/DSA/tree/master/3442-maximum-difference-between-even-and-odd-frequency-i) |
@@ -116,6 +118,7 @@
 ## Prefix Sum
 |  |
 | ------- |
+| [0560-subarray-sum-equals-k](https://github.com/SrushtiPatil-dot/DSA/tree/master/0560-subarray-sum-equals-k) |
 | [0724-find-pivot-index](https://github.com/SrushtiPatil-dot/DSA/tree/master/0724-find-pivot-index) |
 | [1480-running-sum-of-1d-array](https://github.com/SrushtiPatil-dot/DSA/tree/master/1480-running-sum-of-1d-array) |
 | [2256-minimum-average-difference](https://github.com/SrushtiPatil-dot/DSA/tree/master/2256-minimum-average-difference) |
