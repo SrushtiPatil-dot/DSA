@@ -53,6 +53,7 @@
 | [1672-richest-customer-wealth](https://github.com/SrushtiPatil-dot/DSA/tree/master/1672-richest-customer-wealth) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/SrushtiPatil-dot/DSA/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [1929-concatenation-of-array](https://github.com/SrushtiPatil-dot/DSA/tree/master/1929-concatenation-of-array) |
+| [2256-minimum-average-difference](https://github.com/SrushtiPatil-dot/DSA/tree/master/2256-minimum-average-difference) |
 | [2404-most-frequent-even-element](https://github.com/SrushtiPatil-dot/DSA/tree/master/2404-most-frequent-even-element) |
 ## Hash Table
 |  |
@@ -114,6 +115,7 @@
 |  |
 | ------- |
 | [1480-running-sum-of-1d-array](https://github.com/SrushtiPatil-dot/DSA/tree/master/1480-running-sum-of-1d-array) |
+| [2256-minimum-average-difference](https://github.com/SrushtiPatil-dot/DSA/tree/master/2256-minimum-average-difference) |
 ## Matrix
 |  |
 | ------- |
