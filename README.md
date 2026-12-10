@@ -57,6 +57,7 @@
 | [1929-concatenation-of-array](https://github.com/SrushtiPatil-dot/DSA/tree/master/1929-concatenation-of-array) |
 | [2256-minimum-average-difference](https://github.com/SrushtiPatil-dot/DSA/tree/master/2256-minimum-average-difference) |
 | [2270-number-of-ways-to-split-array](https://github.com/SrushtiPatil-dot/DSA/tree/master/2270-number-of-ways-to-split-array) |
+| [2295-replace-elements-in-an-array](https://github.com/SrushtiPatil-dot/DSA/tree/master/2295-replace-elements-in-an-array) |
 | [2404-most-frequent-even-element](https://github.com/SrushtiPatil-dot/DSA/tree/master/2404-most-frequent-even-element) |
 ## Hash Table
 |  |
@@ -69,6 +70,7 @@
 | [0242-valid-anagram](https://github.com/SrushtiPatil-dot/DSA/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/SrushtiPatil-dot/DSA/tree/master/0347-top-k-frequent-elements) |
 | [0560-subarray-sum-equals-k](https://github.com/SrushtiPatil-dot/DSA/tree/master/0560-subarray-sum-equals-k) |
+| [2295-replace-elements-in-an-array](https://github.com/SrushtiPatil-dot/DSA/tree/master/2295-replace-elements-in-an-array) |
 | [2404-most-frequent-even-element](https://github.com/SrushtiPatil-dot/DSA/tree/master/2404-most-frequent-even-element) |
 | [3438-find-valid-pair-of-adjacent-digits-in-string](https://github.com/SrushtiPatil-dot/DSA/tree/master/3438-find-valid-pair-of-adjacent-digits-in-string) |
 | [3442-maximum-difference-between-even-and-odd-frequency-i](https://github.com/SrushtiPatil-dot/DSA/tree/master/3442-maximum-difference-between-even-and-odd-frequency-i) |
@@ -131,6 +133,7 @@
 |  |
 | ------- |
 | [1929-concatenation-of-array](https://github.com/SrushtiPatil-dot/DSA/tree/master/1929-concatenation-of-array) |
+| [2295-replace-elements-in-an-array](https://github.com/SrushtiPatil-dot/DSA/tree/master/2295-replace-elements-in-an-array) |
 ## Two Pointers
 |  |
 | ------- |
