@@ -57,6 +57,7 @@
 | [1672-richest-customer-wealth](https://github.com/SrushtiPatil-dot/DSA/tree/master/1672-richest-customer-wealth) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/SrushtiPatil-dot/DSA/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [1929-concatenation-of-array](https://github.com/SrushtiPatil-dot/DSA/tree/master/1929-concatenation-of-array) |
+| [1980-find-unique-binary-string](https://github.com/SrushtiPatil-dot/DSA/tree/master/1980-find-unique-binary-string) |
 | [2256-minimum-average-difference](https://github.com/SrushtiPatil-dot/DSA/tree/master/2256-minimum-average-difference) |
 | [2270-number-of-ways-to-split-array](https://github.com/SrushtiPatil-dot/DSA/tree/master/2270-number-of-ways-to-split-array) |
 | [2295-replace-elements-in-an-array](https://github.com/SrushtiPatil-dot/DSA/tree/master/2295-replace-elements-in-an-array) |
@@ -74,6 +75,7 @@
 | [0347-top-k-frequent-elements](https://github.com/SrushtiPatil-dot/DSA/tree/master/0347-top-k-frequent-elements) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/SrushtiPatil-dot/DSA/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0560-subarray-sum-equals-k](https://github.com/SrushtiPatil-dot/DSA/tree/master/0560-subarray-sum-equals-k) |
+| [1980-find-unique-binary-string](https://github.com/SrushtiPatil-dot/DSA/tree/master/1980-find-unique-binary-string) |
 | [2295-replace-elements-in-an-array](https://github.com/SrushtiPatil-dot/DSA/tree/master/2295-replace-elements-in-an-array) |
 | [2404-most-frequent-even-element](https://github.com/SrushtiPatil-dot/DSA/tree/master/2404-most-frequent-even-element) |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/SrushtiPatil-dot/DSA/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
@@ -118,6 +120,7 @@
 | [0049-group-anagrams](https://github.com/SrushtiPatil-dot/DSA/tree/master/0049-group-anagrams) |
 | [0242-valid-anagram](https://github.com/SrushtiPatil-dot/DSA/tree/master/0242-valid-anagram) |
 | [1859-sorting-the-sentence](https://github.com/SrushtiPatil-dot/DSA/tree/master/1859-sorting-the-sentence) |
+| [1980-find-unique-binary-string](https://github.com/SrushtiPatil-dot/DSA/tree/master/1980-find-unique-binary-string) |
 | [2042-check-if-numbers-are-ascending-in-a-sentence](https://github.com/SrushtiPatil-dot/DSA/tree/master/2042-check-if-numbers-are-ascending-in-a-sentence) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/SrushtiPatil-dot/DSA/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [3438-find-valid-pair-of-adjacent-digits-in-string](https://github.com/SrushtiPatil-dot/DSA/tree/master/3438-find-valid-pair-of-adjacent-digits-in-string) |
@@ -171,4 +174,8 @@
 |  |
 | ------- |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/SrushtiPatil-dot/DSA/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
+## Backtracking
+|  |
+| ------- |
+| [1980-find-unique-binary-string](https://github.com/SrushtiPatil-dot/DSA/tree/master/1980-find-unique-binary-string) |
 <!---LeetCode Topics End-->
