@@ -9,6 +9,7 @@
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/SrushtiPatil-dot/DSA/tree/master/1201-ugly-number-iii) |
+| [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/SrushtiPatil-dot/DSA/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
 ## Combinatorics
 |  |
 | ------- |
@@ -60,6 +61,7 @@
 | [2270-number-of-ways-to-split-array](https://github.com/SrushtiPatil-dot/DSA/tree/master/2270-number-of-ways-to-split-array) |
 | [2295-replace-elements-in-an-array](https://github.com/SrushtiPatil-dot/DSA/tree/master/2295-replace-elements-in-an-array) |
 | [2404-most-frequent-even-element](https://github.com/SrushtiPatil-dot/DSA/tree/master/2404-most-frequent-even-element) |
+| [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/SrushtiPatil-dot/DSA/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
 ## Hash Table
 |  |
 | ------- |
@@ -74,6 +76,7 @@
 | [0560-subarray-sum-equals-k](https://github.com/SrushtiPatil-dot/DSA/tree/master/0560-subarray-sum-equals-k) |
 | [2295-replace-elements-in-an-array](https://github.com/SrushtiPatil-dot/DSA/tree/master/2295-replace-elements-in-an-array) |
 | [2404-most-frequent-even-element](https://github.com/SrushtiPatil-dot/DSA/tree/master/2404-most-frequent-even-element) |
+| [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/SrushtiPatil-dot/DSA/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
 | [3438-find-valid-pair-of-adjacent-digits-in-string](https://github.com/SrushtiPatil-dot/DSA/tree/master/3438-find-valid-pair-of-adjacent-digits-in-string) |
 | [3442-maximum-difference-between-even-and-odd-frequency-i](https://github.com/SrushtiPatil-dot/DSA/tree/master/3442-maximum-difference-between-even-and-odd-frequency-i) |
 ## Divide and Conquer
@@ -94,6 +97,7 @@
 | [0347-top-k-frequent-elements](https://github.com/SrushtiPatil-dot/DSA/tree/master/0347-top-k-frequent-elements) |
 | [0905-sort-array-by-parity](https://github.com/SrushtiPatil-dot/DSA/tree/master/0905-sort-array-by-parity) |
 | [1859-sorting-the-sentence](https://github.com/SrushtiPatil-dot/DSA/tree/master/1859-sorting-the-sentence) |
+| [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/SrushtiPatil-dot/DSA/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
 ## Counting
 |  |
 | ------- |
@@ -163,4 +167,8 @@
 |  |
 | ------- |
 | [1859-sorting-the-sentence](https://github.com/SrushtiPatil-dot/DSA/tree/master/1859-sorting-the-sentence) |
+## Greedy
+|  |
+| ------- |
+| [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/SrushtiPatil-dot/DSA/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
 <!---LeetCode Topics End-->
