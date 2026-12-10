@@ -47,6 +47,7 @@
 | [0229-majority-element-ii](https://github.com/SrushtiPatil-dot/DSA/tree/master/0229-majority-element-ii) |
 | [0283-move-zeroes](https://github.com/SrushtiPatil-dot/DSA/tree/master/0283-move-zeroes) |
 | [0347-top-k-frequent-elements](https://github.com/SrushtiPatil-dot/DSA/tree/master/0347-top-k-frequent-elements) |
+| [0448-find-all-numbers-disappeared-in-an-array](https://github.com/SrushtiPatil-dot/DSA/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0485-max-consecutive-ones](https://github.com/SrushtiPatil-dot/DSA/tree/master/0485-max-consecutive-ones) |
 | [0560-subarray-sum-equals-k](https://github.com/SrushtiPatil-dot/DSA/tree/master/0560-subarray-sum-equals-k) |
 | [0724-find-pivot-index](https://github.com/SrushtiPatil-dot/DSA/tree/master/0724-find-pivot-index) |
@@ -69,6 +70,7 @@
 | [0229-majority-element-ii](https://github.com/SrushtiPatil-dot/DSA/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/SrushtiPatil-dot/DSA/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/SrushtiPatil-dot/DSA/tree/master/0347-top-k-frequent-elements) |
+| [0448-find-all-numbers-disappeared-in-an-array](https://github.com/SrushtiPatil-dot/DSA/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0560-subarray-sum-equals-k](https://github.com/SrushtiPatil-dot/DSA/tree/master/0560-subarray-sum-equals-k) |
 | [2295-replace-elements-in-an-array](https://github.com/SrushtiPatil-dot/DSA/tree/master/2295-replace-elements-in-an-array) |
 | [2404-most-frequent-even-element](https://github.com/SrushtiPatil-dot/DSA/tree/master/2404-most-frequent-even-element) |
