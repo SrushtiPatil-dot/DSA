@@ -54,6 +54,7 @@
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/SrushtiPatil-dot/DSA/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0485-max-consecutive-ones](https://github.com/SrushtiPatil-dot/DSA/tree/master/0485-max-consecutive-ones) |
 | [0560-subarray-sum-equals-k](https://github.com/SrushtiPatil-dot/DSA/tree/master/0560-subarray-sum-equals-k) |
+| [0682-baseball-game](https://github.com/SrushtiPatil-dot/DSA/tree/master/0682-baseball-game) |
 | [0724-find-pivot-index](https://github.com/SrushtiPatil-dot/DSA/tree/master/0724-find-pivot-index) |
 | [0905-sort-array-by-parity](https://github.com/SrushtiPatil-dot/DSA/tree/master/0905-sort-array-by-parity) |
 | [1480-running-sum-of-1d-array](https://github.com/SrushtiPatil-dot/DSA/tree/master/1480-running-sum-of-1d-array) |
@@ -147,6 +148,7 @@
 ## Simulation
 |  |
 | ------- |
+| [0682-baseball-game](https://github.com/SrushtiPatil-dot/DSA/tree/master/0682-baseball-game) |
 | [1929-concatenation-of-array](https://github.com/SrushtiPatil-dot/DSA/tree/master/1929-concatenation-of-array) |
 | [2295-replace-elements-in-an-array](https://github.com/SrushtiPatil-dot/DSA/tree/master/2295-replace-elements-in-an-array) |
 ## Two Pointers
@@ -192,6 +194,7 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/SrushtiPatil-dot/DSA/tree/master/0020-valid-parentheses) |
+| [0682-baseball-game](https://github.com/SrushtiPatil-dot/DSA/tree/master/0682-baseball-game) |
 ## Bracket Sequences
 |  |
 | ------- |
