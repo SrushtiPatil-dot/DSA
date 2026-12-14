@@ -122,6 +122,7 @@
 ## String
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/SrushtiPatil-dot/DSA/tree/master/0020-valid-parentheses) |
 | [0049-group-anagrams](https://github.com/SrushtiPatil-dot/DSA/tree/master/0049-group-anagrams) |
 | [0242-valid-anagram](https://github.com/SrushtiPatil-dot/DSA/tree/master/0242-valid-anagram) |
 | [1859-sorting-the-sentence](https://github.com/SrushtiPatil-dot/DSA/tree/master/1859-sorting-the-sentence) |
@@ -187,4 +188,12 @@
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/SrushtiPatil-dot/DSA/tree/master/0268-missing-number) |
+## Stack
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/SrushtiPatil-dot/DSA/tree/master/0020-valid-parentheses) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/SrushtiPatil-dot/DSA/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
