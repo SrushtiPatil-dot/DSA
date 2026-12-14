@@ -127,6 +127,7 @@
 | [0049-group-anagrams](https://github.com/SrushtiPatil-dot/DSA/tree/master/0049-group-anagrams) |
 | [0242-valid-anagram](https://github.com/SrushtiPatil-dot/DSA/tree/master/0242-valid-anagram) |
 | [0844-backspace-string-compare](https://github.com/SrushtiPatil-dot/DSA/tree/master/0844-backspace-string-compare) |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/SrushtiPatil-dot/DSA/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1859-sorting-the-sentence](https://github.com/SrushtiPatil-dot/DSA/tree/master/1859-sorting-the-sentence) |
 | [1980-find-unique-binary-string](https://github.com/SrushtiPatil-dot/DSA/tree/master/1980-find-unique-binary-string) |
 | [2042-check-if-numbers-are-ascending-in-a-sentence](https://github.com/SrushtiPatil-dot/DSA/tree/master/2042-check-if-numbers-are-ascending-in-a-sentence) |
@@ -199,6 +200,7 @@
 | [0020-valid-parentheses](https://github.com/SrushtiPatil-dot/DSA/tree/master/0020-valid-parentheses) |
 | [0682-baseball-game](https://github.com/SrushtiPatil-dot/DSA/tree/master/0682-baseball-game) |
 | [0844-backspace-string-compare](https://github.com/SrushtiPatil-dot/DSA/tree/master/0844-backspace-string-compare) |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/SrushtiPatil-dot/DSA/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 ## Bracket Sequences
 |  |
 | ------- |
