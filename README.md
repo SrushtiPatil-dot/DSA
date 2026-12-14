@@ -126,6 +126,7 @@
 | [0020-valid-parentheses](https://github.com/SrushtiPatil-dot/DSA/tree/master/0020-valid-parentheses) |
 | [0049-group-anagrams](https://github.com/SrushtiPatil-dot/DSA/tree/master/0049-group-anagrams) |
 | [0242-valid-anagram](https://github.com/SrushtiPatil-dot/DSA/tree/master/0242-valid-anagram) |
+| [0844-backspace-string-compare](https://github.com/SrushtiPatil-dot/DSA/tree/master/0844-backspace-string-compare) |
 | [1859-sorting-the-sentence](https://github.com/SrushtiPatil-dot/DSA/tree/master/1859-sorting-the-sentence) |
 | [1980-find-unique-binary-string](https://github.com/SrushtiPatil-dot/DSA/tree/master/1980-find-unique-binary-string) |
 | [2042-check-if-numbers-are-ascending-in-a-sentence](https://github.com/SrushtiPatil-dot/DSA/tree/master/2042-check-if-numbers-are-ascending-in-a-sentence) |
@@ -149,6 +150,7 @@
 |  |
 | ------- |
 | [0682-baseball-game](https://github.com/SrushtiPatil-dot/DSA/tree/master/0682-baseball-game) |
+| [0844-backspace-string-compare](https://github.com/SrushtiPatil-dot/DSA/tree/master/0844-backspace-string-compare) |
 | [1929-concatenation-of-array](https://github.com/SrushtiPatil-dot/DSA/tree/master/1929-concatenation-of-array) |
 | [2295-replace-elements-in-an-array](https://github.com/SrushtiPatil-dot/DSA/tree/master/2295-replace-elements-in-an-array) |
 ## Two Pointers
@@ -158,6 +160,7 @@
 | [0027-remove-element](https://github.com/SrushtiPatil-dot/DSA/tree/master/0027-remove-element) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/SrushtiPatil-dot/DSA/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0283-move-zeroes](https://github.com/SrushtiPatil-dot/DSA/tree/master/0283-move-zeroes) |
+| [0844-backspace-string-compare](https://github.com/SrushtiPatil-dot/DSA/tree/master/0844-backspace-string-compare) |
 | [0905-sort-array-by-parity](https://github.com/SrushtiPatil-dot/DSA/tree/master/0905-sort-array-by-parity) |
 | [3884-first-matching-character-from-both-ends](https://github.com/SrushtiPatil-dot/DSA/tree/master/3884-first-matching-character-from-both-ends) |
 ## Heap (Priority Queue)
@@ -195,6 +198,7 @@
 | ------- |
 | [0020-valid-parentheses](https://github.com/SrushtiPatil-dot/DSA/tree/master/0020-valid-parentheses) |
 | [0682-baseball-game](https://github.com/SrushtiPatil-dot/DSA/tree/master/0682-baseball-game) |
+| [0844-backspace-string-compare](https://github.com/SrushtiPatil-dot/DSA/tree/master/0844-backspace-string-compare) |
 ## Bracket Sequences
 |  |
 | ------- |
