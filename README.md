@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/SrushtiPatil-dot/DSA/tree/master/0268-missing-number) |
+| [0412-fizz-buzz](https://github.com/SrushtiPatil-dot/DSA/tree/master/0412-fizz-buzz) |
 | [1201-ugly-number-iii](https://github.com/SrushtiPatil-dot/DSA/tree/master/1201-ugly-number-iii) |
 ## Binary Search
 |  |
@@ -129,6 +130,7 @@
 | [0020-valid-parentheses](https://github.com/SrushtiPatil-dot/DSA/tree/master/0020-valid-parentheses) |
 | [0049-group-anagrams](https://github.com/SrushtiPatil-dot/DSA/tree/master/0049-group-anagrams) |
 | [0242-valid-anagram](https://github.com/SrushtiPatil-dot/DSA/tree/master/0242-valid-anagram) |
+| [0412-fizz-buzz](https://github.com/SrushtiPatil-dot/DSA/tree/master/0412-fizz-buzz) |
 | [0844-backspace-string-compare](https://github.com/SrushtiPatil-dot/DSA/tree/master/0844-backspace-string-compare) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/SrushtiPatil-dot/DSA/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1859-sorting-the-sentence](https://github.com/SrushtiPatil-dot/DSA/tree/master/1859-sorting-the-sentence) |
@@ -154,6 +156,7 @@
 ## Simulation
 |  |
 | ------- |
+| [0412-fizz-buzz](https://github.com/SrushtiPatil-dot/DSA/tree/master/0412-fizz-buzz) |
 | [0682-baseball-game](https://github.com/SrushtiPatil-dot/DSA/tree/master/0682-baseball-game) |
 | [0844-backspace-string-compare](https://github.com/SrushtiPatil-dot/DSA/tree/master/0844-backspace-string-compare) |
 | [1929-concatenation-of-array](https://github.com/SrushtiPatil-dot/DSA/tree/master/1929-concatenation-of-array) |
