@@ -7,6 +7,7 @@
 | [0268-missing-number](https://github.com/SrushtiPatil-dot/DSA/tree/master/0268-missing-number) |
 | [0412-fizz-buzz](https://github.com/SrushtiPatil-dot/DSA/tree/master/0412-fizz-buzz) |
 | [1201-ugly-number-iii](https://github.com/SrushtiPatil-dot/DSA/tree/master/1201-ugly-number-iii) |
+| [2544-alternating-digit-sum](https://github.com/SrushtiPatil-dot/DSA/tree/master/2544-alternating-digit-sum) |
 ## Binary Search
 |  |
 | ------- |
