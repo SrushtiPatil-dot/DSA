@@ -69,6 +69,7 @@
 | [2295-replace-elements-in-an-array](https://github.com/SrushtiPatil-dot/DSA/tree/master/2295-replace-elements-in-an-array) |
 | [2404-most-frequent-even-element](https://github.com/SrushtiPatil-dot/DSA/tree/master/2404-most-frequent-even-element) |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/SrushtiPatil-dot/DSA/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
+| [3842-toggle-light-bulbs](https://github.com/SrushtiPatil-dot/DSA/tree/master/3842-toggle-light-bulbs) |
 ## Hash Table
 |  |
 | ------- |
@@ -89,6 +90,7 @@
 | [3438-find-valid-pair-of-adjacent-digits-in-string](https://github.com/SrushtiPatil-dot/DSA/tree/master/3438-find-valid-pair-of-adjacent-digits-in-string) |
 | [3442-maximum-difference-between-even-and-odd-frequency-i](https://github.com/SrushtiPatil-dot/DSA/tree/master/3442-maximum-difference-between-even-and-odd-frequency-i) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/SrushtiPatil-dot/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/SrushtiPatil-dot/DSA/tree/master/3842-toggle-light-bulbs) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -110,6 +112,7 @@
 | [1859-sorting-the-sentence](https://github.com/SrushtiPatil-dot/DSA/tree/master/1859-sorting-the-sentence) |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/SrushtiPatil-dot/DSA/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/SrushtiPatil-dot/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/SrushtiPatil-dot/DSA/tree/master/3842-toggle-light-bulbs) |
 ## Counting
 |  |
 | ------- |
@@ -162,6 +165,7 @@
 | [0844-backspace-string-compare](https://github.com/SrushtiPatil-dot/DSA/tree/master/0844-backspace-string-compare) |
 | [1929-concatenation-of-array](https://github.com/SrushtiPatil-dot/DSA/tree/master/1929-concatenation-of-array) |
 | [2295-replace-elements-in-an-array](https://github.com/SrushtiPatil-dot/DSA/tree/master/2295-replace-elements-in-an-array) |
+| [3842-toggle-light-bulbs](https://github.com/SrushtiPatil-dot/DSA/tree/master/3842-toggle-light-bulbs) |
 ## Two Pointers
 |  |
 | ------- |
