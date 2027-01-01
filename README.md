@@ -13,6 +13,7 @@
 | ------- |
 | [0268-missing-number](https://github.com/SrushtiPatil-dot/DSA/tree/master/0268-missing-number) |
 | [0278-first-bad-version](https://github.com/SrushtiPatil-dot/DSA/tree/master/0278-first-bad-version) |
+| [0374-guess-number-higher-or-lower](https://github.com/SrushtiPatil-dot/DSA/tree/master/0374-guess-number-higher-or-lower) |
 | [1201-ugly-number-iii](https://github.com/SrushtiPatil-dot/DSA/tree/master/1201-ugly-number-iii) |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/SrushtiPatil-dot/DSA/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
 ## Combinatorics
@@ -223,4 +224,5 @@
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/SrushtiPatil-dot/DSA/tree/master/0278-first-bad-version) |
+| [0374-guess-number-higher-or-lower](https://github.com/SrushtiPatil-dot/DSA/tree/master/0374-guess-number-higher-or-lower) |
 <!---LeetCode Topics End-->
