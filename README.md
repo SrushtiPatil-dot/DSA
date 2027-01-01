@@ -15,6 +15,7 @@
 | [0278-first-bad-version](https://github.com/SrushtiPatil-dot/DSA/tree/master/0278-first-bad-version) |
 | [0374-guess-number-higher-or-lower](https://github.com/SrushtiPatil-dot/DSA/tree/master/0374-guess-number-higher-or-lower) |
 | [1201-ugly-number-iii](https://github.com/SrushtiPatil-dot/DSA/tree/master/1201-ugly-number-iii) |
+| [1346-check-if-n-and-its-double-exist](https://github.com/SrushtiPatil-dot/DSA/tree/master/1346-check-if-n-and-its-double-exist) |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/SrushtiPatil-dot/DSA/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
 ## Combinatorics
 |  |
@@ -61,6 +62,7 @@
 | [0682-baseball-game](https://github.com/SrushtiPatil-dot/DSA/tree/master/0682-baseball-game) |
 | [0724-find-pivot-index](https://github.com/SrushtiPatil-dot/DSA/tree/master/0724-find-pivot-index) |
 | [0905-sort-array-by-parity](https://github.com/SrushtiPatil-dot/DSA/tree/master/0905-sort-array-by-parity) |
+| [1346-check-if-n-and-its-double-exist](https://github.com/SrushtiPatil-dot/DSA/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1480-running-sum-of-1d-array](https://github.com/SrushtiPatil-dot/DSA/tree/master/1480-running-sum-of-1d-array) |
 | [1672-richest-customer-wealth](https://github.com/SrushtiPatil-dot/DSA/tree/master/1672-richest-customer-wealth) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/SrushtiPatil-dot/DSA/tree/master/1752-check-if-array-is-sorted-and-rotated) |
@@ -85,6 +87,7 @@
 | [0347-top-k-frequent-elements](https://github.com/SrushtiPatil-dot/DSA/tree/master/0347-top-k-frequent-elements) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/SrushtiPatil-dot/DSA/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0560-subarray-sum-equals-k](https://github.com/SrushtiPatil-dot/DSA/tree/master/0560-subarray-sum-equals-k) |
+| [1346-check-if-n-and-its-double-exist](https://github.com/SrushtiPatil-dot/DSA/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1980-find-unique-binary-string](https://github.com/SrushtiPatil-dot/DSA/tree/master/1980-find-unique-binary-string) |
 | [2295-replace-elements-in-an-array](https://github.com/SrushtiPatil-dot/DSA/tree/master/2295-replace-elements-in-an-array) |
 | [2404-most-frequent-even-element](https://github.com/SrushtiPatil-dot/DSA/tree/master/2404-most-frequent-even-element) |
@@ -111,6 +114,7 @@
 | [0268-missing-number](https://github.com/SrushtiPatil-dot/DSA/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/SrushtiPatil-dot/DSA/tree/master/0347-top-k-frequent-elements) |
 | [0905-sort-array-by-parity](https://github.com/SrushtiPatil-dot/DSA/tree/master/0905-sort-array-by-parity) |
+| [1346-check-if-n-and-its-double-exist](https://github.com/SrushtiPatil-dot/DSA/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1859-sorting-the-sentence](https://github.com/SrushtiPatil-dot/DSA/tree/master/1859-sorting-the-sentence) |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/SrushtiPatil-dot/DSA/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/SrushtiPatil-dot/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -177,6 +181,7 @@
 | [0283-move-zeroes](https://github.com/SrushtiPatil-dot/DSA/tree/master/0283-move-zeroes) |
 | [0844-backspace-string-compare](https://github.com/SrushtiPatil-dot/DSA/tree/master/0844-backspace-string-compare) |
 | [0905-sort-array-by-parity](https://github.com/SrushtiPatil-dot/DSA/tree/master/0905-sort-array-by-parity) |
+| [1346-check-if-n-and-its-double-exist](https://github.com/SrushtiPatil-dot/DSA/tree/master/1346-check-if-n-and-its-double-exist) |
 | [3884-first-matching-character-from-both-ends](https://github.com/SrushtiPatil-dot/DSA/tree/master/3884-first-matching-character-from-both-ends) |
 ## Heap (Priority Queue)
 |  |
